@@ -1902,6 +1902,11 @@ Methods Summary of Large Multi-Modality Model
 [[paper]](https://arxiv.org/abs/2601.23224)
 [[code]](https://github.com/MCG-NJU/Video-o3)
 
+**(*NeurIPS2026_LensVLM*) LensVLM: Selective Context Expansion for Compressed Visual Representation of Text.** <br>
+*Roy Xie, Dan Friedman, Donghan Yu, Bowen Pan, Christopher Fifty, Jang-Hyun Kim, Xianzhi Du, Zhe Gan, Vivek Rathod, Bhuwan Dhingra.*<br>
+[[paper]](https://arxiv.org/abs/2605.07019)
+[[code]](https://github.com/apple-aiml-research/ml-lensvlm)
+
 **(*arXiv2026_VideoChat3*) VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding.** <br>
 *Xinhao Li, Yuhan Zhu, Xiangyu Zeng, Yuhao Dong, Haoning Wu, Zhiqiu Zhang, Yuandong Yang, Changlian Ma, Qingyu Zhang, Yansong Shi, Xinyu Chen, Haoran Chen, Zizheng Huang, Jun Zhang, Kun Ouyang, Lin Sui, Ziang Yan, Yicheng Xu, Chenting Wang, Yinan He, Hongjie Zhang, Yi Wang, Yu Qiao, Yali Wang, Ziwei Liu, Kai Chen, Limin Wang.*<br>
 [[paper]](https://arxiv.org/abs/2607.14935)
